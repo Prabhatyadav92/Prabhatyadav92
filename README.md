@@ -49,10 +49,10 @@ I'm **Prabhat Yadav**, a software developer focused on building practical web ap
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prabhatyadav92&show_icons=true&hide_border=true&title_color=2A827A&icon_color=C47B52&text_color=596273&bg_color=F5F2EA" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prabhatyadav92&layout=compact&hide_border=true&title_color=2A827A&text_color=596273&bg_color=F5F2EA" alt="Most used languages"/>
+<img width="49%" src="assets/stats.svg" alt="GitHub statistics"/>
+<img width="49%" src="assets/languages.svg" alt="Most used languages"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prabhatyadav92&bg_color=F5F2EA&color=111827&line=2A827A&point=C47B52&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img src="assets/contributions.svg" width="100%" alt="Contribution activity graph"/>
 
 </div>
 

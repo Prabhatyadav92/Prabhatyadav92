@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="175" viewBox="0 0 490 175">
+  <rect width="490" height="175" rx="12" fill="#F5F2EA"/>
+  <rect x="0" y="0" width="5" height="175" rx="2.5" fill="#2A827A"/>
+  <text x="26" y="34" fill="#2A827A" font-family="Arial,sans-serif" font-size="16" font-weight="700">GitHub Statistics</text>
+  <text x="458" y="34" text-anchor="end" fill="#C47B52" font-family="monospace" font-size="11">LIVE / 1Y</text>
+  <line x1="26" y1="45" x2="464" y2="45" stroke="#111827" stroke-opacity="0.08"/>
+  <circle cx="32" cy="62" r="3.5" fill="#C47B52"/>
+  <text x="46" y="66" fill="#596273" font-family="Arial,sans-serif" font-size="13">Total Stars Earned</text>
+  <text x="458" y="66" text-anchor="end" fill="#111827" font-family="monospace" font-size="13" font-weight="700">5</text>
+  <circle cx="32" cy="84" r="3.5" fill="#2A827A"/>
+  <text x="46" y="88" fill="#596273" font-family="Arial,sans-serif" font-size="13">Commits (Last 1Y)</text>
+  <text x="458" y="88" text-anchor="end" fill="#111827" font-family="monospace" font-size="13" font-weight="700">301</text>
+  <circle cx="32" cy="106" r="3.5" fill="#2A827A"/>
+  <text x="46" y="110" fill="#596273" font-family="Arial,sans-serif" font-size="13">Total Contributions (1Y)</text>
+  <text x="458" y="110" text-anchor="end" fill="#111827" font-family="monospace" font-size="13" font-weight="700">339</text>
+  <circle cx="32" cy="128" r="3.5" fill="#C47B52"/>
+  <text x="46" y="132" fill="#596273" font-family="Arial,sans-serif" font-size="13">Pull Requests</text>
+  <text x="458" y="132" text-anchor="end" fill="#111827" font-family="monospace" font-size="13" font-weight="700">5</text>
+  <circle cx="32" cy="150" r="3.5" fill="#111827"/>
+  <text x="46" y="154" fill="#596273" font-family="Arial,sans-serif" font-size="13">Public Repositories</text>
+  <text x="458" y="154" text-anchor="end" fill="#111827" font-family="monospace" font-size="13" font-weight="700">28 (2 forks)</text>
+</svg>
