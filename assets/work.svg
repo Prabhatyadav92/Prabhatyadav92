@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="82" viewBox="0 0 1000 82">
+
+<rect width="1000" height="82" rx="12" fill="#F5F2EA"/>
+<rect x="0" y="0" width="6" height="82" rx="3" fill="#2A827A"/>
+<text x="30" y="31" fill="#C47B52" font-family="monospace" font-size="12" letter-spacing="2">02</text>
+<text x="30" y="60" fill="#111827" font-family="Arial,sans-serif" font-size="25" font-weight="700">SELECTED WORK</text>
+<text x="965" y="51" text-anchor="end" fill="#596273" font-family="Arial,sans-serif" font-size="13">Products, not just demos</text>
+
+</svg>
