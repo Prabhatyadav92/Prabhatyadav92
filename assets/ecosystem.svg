@@ -1,18 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+  <rect width="1000" height="390" rx="16" fill="#111827"/>
+  <text x="36" y="38" fill="#C47B52" font-family="monospace" font-size="12" letter-spacing="2.5">PROJECT ECOSYSTEM — FEATURED BUILDS</text>
+  <text x="964" y="38" text-anchor="end" fill="#596273" font-family="monospace" font-size="11">04 SELECTED REPOS</text>
 
-<rect width="1000" height="260" rx="16" fill="#111827"/>
-<text x="34" y="38" fill="#C47B52" font-family="monospace" font-size="12" letter-spacing="2">PROJECT ECOSYSTEM</text>
-<rect x="35" y="72" width="275" height="145" rx="12" fill="#1D2939" stroke="#2A827A"/>
-<text x="58" y="108" fill="#F5F2EA" font-family="Arial" font-size="20" font-weight="700">CivicConnect</text>
-<text x="58" y="138" fill="#BFC8D4" font-family="Arial" font-size="13">AI-assisted civic issue reporting</text>
-<text x="58" y="180" fill="#2A827A" font-family="monospace" font-size="12">01 / CIVIC TECH</text>
-<rect x="362" y="72" width="275" height="145" rx="12" fill="#1D2939" stroke="#C47B52"/>
-<text x="385" y="108" fill="#F5F2EA" font-family="Arial" font-size="20" font-weight="700">ToolShare</text>
-<text x="385" y="138" fill="#BFC8D4" font-family="Arial" font-size="13">Neighbourhood tool lending</text>
-<text x="385" y="180" fill="#C47B52" font-family="monospace" font-size="12">02 / COMMUNITY</text>
-<rect x="689" y="72" width="275" height="145" rx="12" fill="#1D2939" stroke="#2A827A"/>
-<text x="712" y="108" fill="#F5F2EA" font-family="Arial" font-size="20" font-weight="700">RepoLens</text>
-<text x="712" y="138" fill="#BFC8D4" font-family="Arial" font-size="13">GitHub repository RAG assistant</text>
-<text x="712" y="180" fill="#2A827A" font-family="monospace" font-size="12">03 / DEVELOPER TOOLS</text>
+  <!-- Card 1: PrepForge AI -->
+  <rect x="36" y="60" width="450" height="140" rx="12" fill="#1D2939" stroke="#C47B52" stroke-width="1.2"/>
+  <text x="58" y="95" fill="#F5F2EA" font-family="Arial,sans-serif" font-size="20" font-weight="700">PrepForge AI</text>
+  <text x="58" y="122" fill="#BFC8D4" font-family="Arial,sans-serif" font-size="13">Technical interview &amp; placement prep platform</text>
+  <text x="58" y="141" fill="#8B95A5" font-family="Arial,sans-serif" font-size="12">AI mock interviewer · 315 DSA problems · MERN</text>
+  <text x="58" y="180" fill="#C47B52" font-family="monospace" font-size="12">01 / AI &amp; INTERVIEW PREP</text>
+  <text x="464" y="180" text-anchor="end" fill="#D4D8DF" font-family="monospace" font-size="11">JavaScript</text>
 
+  <!-- Card 2: CivicConnect -->
+  <rect x="514" y="60" width="450" height="140" rx="12" fill="#1D2939" stroke="#2A827A" stroke-width="1.2"/>
+  <text x="536" y="95" fill="#F5F2EA" font-family="Arial,sans-serif" font-size="20" font-weight="700">CivicConnect</text>
+  <text x="536" y="122" fill="#BFC8D4" font-family="Arial,sans-serif" font-size="13">AI-assisted civic issue reporting &amp; routing</text>
+  <text x="536" y="141" fill="#8B95A5" font-family="Arial,sans-serif" font-size="12">Connects citizens &amp; local authorities transparently</text>
+  <text x="536" y="180" fill="#2A827A" font-family="monospace" font-size="12">02 / CIVIC TECH</text>
+  <text x="942" y="180" text-anchor="end" fill="#D4D8DF" font-family="monospace" font-size="11">JavaScript</text>
+
+  <!-- Card 3: ToolShare -->
+  <rect x="36" y="220" width="450" height="140" rx="12" fill="#1D2939" stroke="#2A827A" stroke-width="1.2"/>
+  <text x="58" y="255" fill="#F5F2EA" font-family="Arial,sans-serif" font-size="20" font-weight="700">ToolShare</text>
+  <text x="58" y="282" fill="#BFC8D4" font-family="Arial,sans-serif" font-size="13">Neighbourhood tool borrowing &amp; lending marketplace</text>
+  <text x="58" y="301" fill="#8B95A5" font-family="Arial,sans-serif" font-size="12">Peer-to-peer listings · availability &amp; sharing</text>
+  <text x="58" y="340" fill="#2A827A" font-family="monospace" font-size="12">03 / COMMUNITY</text>
+  <text x="464" y="340" text-anchor="end" fill="#D4D8DF" font-family="monospace" font-size="11">JavaScript</text>
+
+  <!-- Card 4: RepoLens -->
+  <rect x="514" y="220" width="450" height="140" rx="12" fill="#1D2939" stroke="#C47B52" stroke-width="1.2"/>
+  <text x="536" y="255" fill="#F5F2EA" font-family="Arial,sans-serif" font-size="20" font-weight="700">RepoLens</text>
+  <text x="536" y="282" fill="#BFC8D4" font-family="Arial,sans-serif" font-size="13">CLI tool for code health &amp; security auditing</text>
+  <text x="536" y="301" fill="#8B95A5" font-family="Arial,sans-serif" font-size="12">Reports code size, long functions &amp; leaked secrets</text>
+  <text x="536" y="340" fill="#C47B52" font-family="monospace" font-size="12">04 / DEVELOPER CLI · ★ 3</text>
+  <text x="942" y="340" text-anchor="end" fill="#D4D8DF" font-family="monospace" font-size="11">Python</text>
 </svg>

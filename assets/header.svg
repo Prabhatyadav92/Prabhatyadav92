@@ -1,12 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#2A827A" opacity="0.18"/>
+    </pattern>
+  </defs>
 
-<rect width="1000" height="180" rx="18" fill="#111827"/>
-<circle cx="850" cy="90" r="115" fill="#2A827A" opacity=".18"/>
-<circle cx="850" cy="90" r="78" fill="none" stroke="#C47B52" stroke-width="1.5" opacity=".8"/>
-<path d="M785 90h130M850 25v130M804 44l92 92M896 44l-92 92" stroke="#2A827A" opacity=".35"/>
-<text x="54" y="55" fill="#C47B52" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">ENGINEERING / PORTFOLIO  —  2026</text>
-<text x="54" y="112" fill="#F5F2EA" font-family="Arial,sans-serif" font-size="43" font-weight="700">Prabhat Yadav</text>
-<text x="56" y="145" fill="#D4D8DF" font-family="Arial,sans-serif" font-size="17">Full-stack engineering · JavaScript · AI-powered products</text>
-<text x="944" y="166" text-anchor="end" fill="#C47B52" font-family="monospace" font-size="11">PY / 01</text>
+  <rect width="1000" height="200" rx="18" fill="#111827"/>
+  <rect width="1000" height="200" rx="18" fill="url(#grid)"/>
 
+  <!-- Geometric focal emblem -->
+  <circle cx="850" cy="100" r="120" fill="#2A827A" opacity="0.14"/>
+  <circle cx="850" cy="100" r="82" fill="none" stroke="#C47B52" stroke-width="1.5" opacity="0.85"/>
+  <circle cx="850" cy="100" r="46" fill="none" stroke="#2A827A" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.7"/>
+  <path d="M780 100h140M850 30v140M800 50l100 100M900 50l-100 100" stroke="#2A827A" opacity="0.32"/>
+  <circle cx="850" cy="100" r="5" fill="#C47B52"/>
+
+  <!-- Top eyebrow & status pill -->
+  <text x="54" y="48" fill="#C47B52" font-family="monospace" font-size="12" letter-spacing="3.5">ENGINEERING / PORTFOLIO — 2026</text>
+
+  <rect x="54" y="150" width="252" height="26" rx="13" fill="#1D2939" stroke="#2A827A" stroke-width="1"/>
+  <circle cx="71" cy="163" r="4" fill="#2A827A"/>
+  <text x="84" y="167" fill="#D4D8DF" font-family="monospace" font-size="11">OPEN TO SWE &amp; FULL-STACK ROLES</text>
+
+  <!-- Main title & subtitle -->
+  <text x="54" y="102" fill="#F5F2EA" font-family="Arial,sans-serif" font-size="44" font-weight="700">Prabhat Yadav</text>
+  <text x="56" y="132" fill="#D4D8DF" font-family="Arial,sans-serif" font-size="16">Full-Stack Engineer · MERN &amp; Python · Applied AI / GenAI</text>
+
+  <text x="946" y="180" text-anchor="end" fill="#C47B52" font-family="monospace" font-size="11">PY / 01</text>
 </svg>
